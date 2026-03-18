@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Disallow: /privacy.html
+Sitemap: https://www.hydeout.jp/sitemap.xml
